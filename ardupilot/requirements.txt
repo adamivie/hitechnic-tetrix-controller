@@ -1,0 +1,4 @@
+pymavlink>=2.4.0
+pyyaml>=5.4
+smbus2>=0.4.0
+readchar>=3.0  # Optional, for interactive control

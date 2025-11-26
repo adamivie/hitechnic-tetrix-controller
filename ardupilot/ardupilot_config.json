@@ -1,0 +1,50 @@
+{
+  "motor_mapping": {
+    "mode": "tank",
+    "left_motors": [1, 2, 3],
+    "right_motors": [4, 5, 6],
+    "throttle_channel": 1,
+    "steering_channel": 3,
+    "reverse": false
+  },
+  "servo_mapping": {
+    "1": {
+      "channel": 5,
+      "servo": 1
+    },
+    "2": {
+      "channel": 6,
+      "servo": 2
+    },
+    "3": {
+      "channel": 7,
+      "servo": 3
+    },
+    "4": {
+      "channel": 8,
+      "servo": 4
+    },
+    "5": {
+      "channel": 9,
+      "servo": 5
+    },
+    "6": {
+      "channel": 10,
+      "servo": 6
+    }
+  },
+  "hardware": {
+    "motor_addresses": [2, 3, 4],
+    "servo_address": 1,
+    "i2c_bus": 1
+  },
+  "telemetry": {
+    "encoder_rate_hz": 10,
+    "send_encoders": true
+  },
+  "mavlink": {
+    "connection": "udpin:0.0.0.0:14550",
+    "system_id": 1,
+    "component_id": 191
+  }
+}

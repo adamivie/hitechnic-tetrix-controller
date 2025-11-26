@@ -1,0 +1,49 @@
+# ArduPilot Configuration for HiTechnic Controllers
+
+# Motor Configuration
+motor_mapping:
+  mode: tank  # Options: tank, skid, direct
+  left_motors: [1, 2, 3]  # Which motors are on the left side
+  right_motors: [4, 5, 6]  # Which motors are on the right side
+  throttle_channel: 1  # RC channel for throttle
+  steering_channel: 3  # RC channel for steering
+  reverse: false  # Set to true to reverse motor directions
+
+# Servo Configuration
+# Maps ArduPilot servo output channels to HiTechnic servos
+servo_mapping:
+  1:
+    channel: 5  # ArduPilot channel
+    servo: 1    # HiTechnic servo number
+  2:
+    channel: 6
+    servo: 2
+  3:
+    channel: 7
+    servo: 3
+  4:
+    channel: 8
+    servo: 4
+  5:
+    channel: 9
+    servo: 5
+  6:
+    channel: 10
+    servo: 6
+
+# Hardware Configuration
+hardware:
+  motor_addresses: [0x02, 0x03, 0x04]  # I2C addresses of motor controllers
+  servo_address: 0x01  # I2C address of servo controller
+  i2c_bus: 1  # I2C bus number
+
+# Telemetry Configuration
+telemetry:
+  encoder_rate_hz: 10  # Rate to send encoder data to ArduPilot
+  send_encoders: true  # Enable encoder telemetry
+
+# MAVLink Configuration
+mavlink:
+  connection: "udpin:0.0.0.0:14550"  # MAVLink connection string
+  system_id: 1  # MAVLink system ID
+  component_id: 191  # MAVLink component ID (onboard controller)
